@@ -1,0 +1,18 @@
+{
+  "name": "tourist-safety-ethereum",
+  "version": "1.0.0",
+  "description": "Smart Tourist Safety System on a local Ethereum network",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ethers": "^5.7.2",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.12.2"
+  }
+}
